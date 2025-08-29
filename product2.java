@@ -30,7 +30,7 @@ public class product2 {
 
         double total = productPrice1 + productPrice2 + productPrice3;
 
-        double vat = total * 0.07;
+        double vat = total * 0.07; //comment
 
         double netpay = total + vat;
 
